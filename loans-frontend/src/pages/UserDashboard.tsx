@@ -11,11 +11,9 @@ import StatusBadge from '../components/StatusBadge';
 import type { LoanStatus } from '../types';
 
 const schema = z.object({
-  amount: z
-    .number({ invalid_type_error: 'Ingrese un monto valido' })
+  amount: z.number()
     .min(1, 'Monto debe ser mayor a 0'),
-  termMonths: z
-    .number({ invalid_type_error: 'Ingrese un plazo valido' })
+  termMonths: z.number()
     .min(1, 'Plazo minimo 1 mes'),
 });
 
