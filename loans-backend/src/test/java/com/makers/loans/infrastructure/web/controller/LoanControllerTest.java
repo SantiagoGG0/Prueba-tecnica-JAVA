@@ -31,9 +31,6 @@ class LoanControllerTest {
     @Autowired
     private MockMvc mockMvc;
 
-    @Autowired
-    private ObjectMapper mapper;
-
     @MockBean
     private LoanService loanService;
 
@@ -81,7 +78,6 @@ class LoanControllerTest {
     @Test
     @WithMockUser(username = "admin@test.com", roles = {"ADMIN"})
     void getLoans_adminVeTodosLosPrestamos() throws Exception {
-        var adminUser = new com.makers.loans.domain.model.User(2L, "admin@test.com", "", "ADMIN");
         var loan1 = new Loan(BigDecimal.valueOf(1000), 12, 1L);
         loan1.setId(1L);
         var loan2 = new Loan(BigDecimal.valueOf(3000), 36, 1L);

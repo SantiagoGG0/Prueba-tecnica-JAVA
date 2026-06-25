@@ -46,7 +46,6 @@ public class LoanController {
         return ResponseEntity.ok(loans.stream().map(this::toResponse).toList());
     }
 
-    // endpoint reactivo - util para streaming de estado en tiempo real
     @GetMapping(value = "/stream", produces = MediaType.TEXT_EVENT_STREAM_VALUE)
     public Flux<LoanResponse> stream(@AuthenticationPrincipal UserDetails principal) {
         var loans = isAdmin(principal)
