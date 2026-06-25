@@ -1,0 +1,25 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+mvn/
+.DS_Store
+*.iml
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# frontend
+loans-frontend/node_modules/
+loans-frontend/dist/
+loans-frontend/.env.local
+loans-frontend/.env
+
+# logs
+*.log
+logs/
